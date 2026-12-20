@@ -1,0 +1,1 @@
+{"tool_name":"Edit","tool_input":{"file_path":"src/components/Button.tsx","old_string":"const opts = {a}","new_string":"// keep-memo: used in useEffect deps\nconst opts = useMemo(() => ({a}), [a])"}}
