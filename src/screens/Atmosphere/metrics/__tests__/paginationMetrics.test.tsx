@@ -47,7 +47,7 @@ jest.mock('#/components/Layout', () => {
   }
 })
 jest.mock('#/view/screens/NotFound', () => ({NotFoundScreen: () => null}))
-jest.mock('#/view/com/util/error/ErrorMessage', () => ({
+jest.mock('#/components/ErrorMessage', () => ({
   ErrorMessage: () => null,
 }))
 jest.mock('#/view/com/util/List', () => ({

@@ -45,7 +45,6 @@ import {PostFeedErrorMessage} from '#/view/com/posts/PostFeedErrorMessage'
 import {PostFeedItem} from '#/view/com/posts/PostFeedItem'
 import {ShowLessFollowup} from '#/view/com/posts/ShowLessFollowup'
 import {ViewFullThread} from '#/view/com/posts/ViewFullThread'
-import {ErrorMessage} from '#/view/com/util/error/ErrorMessage'
 import {List, type ListRef} from '#/view/com/util/List'
 import {LoadMoreRetryBtn} from '#/view/com/util/LoadMoreRetryBtn'
 import {type VideoFeedSourceContext} from '#/screens/VideoFeed/types'
@@ -54,6 +53,7 @@ import {
   AgeAssuranceDismissibleFeedBanner,
   useInternalState as useAgeAssuranceBannerState,
 } from '#/components/ageAssurance/AgeAssuranceDismissibleFeedBanner'
+import {ErrorMessage} from '#/components/ErrorMessage'
 import {ProgressGuide, SuggestedFollows} from '#/components/FeedInterstitials'
 import {
   PostFeedVideoGridRow,

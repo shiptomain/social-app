@@ -64,7 +64,7 @@ jest.mock('#/components/Loader', () => {
   return {Loader: () => <View testID="loader" />}
 })
 
-jest.mock('#/view/com/util/error/ErrorMessage', () => {
+jest.mock('#/components/ErrorMessage', () => {
   const {Pressable, Text, View} =
     jest.requireActual<typeof import('react-native')>('react-native')
   return {

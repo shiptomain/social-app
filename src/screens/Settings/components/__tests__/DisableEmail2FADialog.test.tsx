@@ -64,7 +64,7 @@ jest.mock('#/components/Typography', () => {
   const {Text} = require('react-native') as typeof import('react-native')
   return {Text, P: Text}
 })
-jest.mock('#/view/com/util/error/ErrorMessage', () => {
+jest.mock('#/components/ErrorMessage', () => {
   const {Text} = require('react-native') as typeof import('react-native')
   return {
     ErrorMessage: ({message}: {message: string}) => <Text>{message}</Text>,

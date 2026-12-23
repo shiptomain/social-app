@@ -17,11 +17,11 @@ import {logger} from '#/logger'
 import {useModerationOpts} from '#/state/preferences/moderation-opts'
 import {type MyListsFilter, useMyListsQuery} from '#/state/queries/my-lists'
 import {atoms as a, useTheme} from '#/alf'
+import {ErrorMessage} from '#/components/ErrorMessage'
 import {BulletList_Stroke1_Corner0_Rounded as ListIcon} from '#/components/icons/BulletList'
 import * as ListCard from '#/components/ListCard'
 import {Text} from '#/components/Typography'
 import {type app} from '#/lexicons'
-import {ErrorMessage} from '../util/error/ErrorMessage'
 import {List} from '../util/List'
 
 const LOADING = {_reactKey: '__loading__'}

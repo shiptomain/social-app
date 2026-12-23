@@ -5,9 +5,9 @@ import {
   useModerationInboxNotificationPreferencesQuery,
   useUpdateModerationInboxNotificationPreferencesMutation,
 } from '#/state/queries/moderation-inbox'
-import {ErrorMessage} from '#/view/com/util/error/ErrorMessage'
 import * as SettingsList from '#/screens/Settings/components/SettingsList'
 import {atoms as a, useTheme} from '#/alf'
+import {ErrorMessage} from '#/components/ErrorMessage'
 import * as Toggle from '#/components/forms/Toggle'
 import * as Layout from '#/components/Layout'
 import {Loader} from '#/components/Loader'
