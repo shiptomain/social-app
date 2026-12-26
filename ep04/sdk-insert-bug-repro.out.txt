@@ -1,0 +1,5 @@
+# node sdk-insert-bug-repro.mjs  (@bsky/sdk 1.5.0, node v22.23.5, run 26 Dec 2026)
+"example.com/cafe then https://example.com/a/very/long/path/here end" 
+  -> "example.com/cafe then example.com/a/very/long/... end"
+"example.com/café then https://example.com/a/very/long/path/here end" 
+  -> "example.com/café thenexample.com/a/very/long/...e end"
